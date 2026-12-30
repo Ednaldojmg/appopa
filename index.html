@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OPA! Ofertas Perto — ofertas das lojas perto de você</title>
+<meta name="description" content="OPA! Ofertas Perto: veja ofertas e cupons das lojas perto de você. Consumidor grátis. Lojista: 100 primeiros com 3 meses grátis.">
+<style>
+  :root{--verde:#0a7a3d;--verde-escuro:#065c2e;--verde-claro:#e6f6ec;--laranja:#ff7a00;--laranja-escuro:#e56a00;--amarelo:#ffd23f;--texto:#17301f;--cinza:#5b6b5f;--branco:#ffffff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--laranja);line-height:1.55}
+  .moldura{max-width:1080px;margin:0 auto;background:var(--verde);min-height:100vh;box-shadow:0 0 0 6px var(--laranja-escuro) inset}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px clamp(18px,5vw,48px)}
+  .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+  .selo{position:relative;flex:0 0 auto;width:92px;height:92px;display:grid;place-items:center;filter:drop-shadow(0 4px 0 rgba(0,0,0,.18))}
+  .selo svg{position:absolute;inset:0;width:100%;height:100%}
+  .selo span{position:relative;z-index:1;font-weight:900;font-size:1.55rem;letter-spacing:.02em;color:var(--laranja);text-shadow:0 2px 0 #fff,0 -2px 0 #fff,2px 0 0 #fff,-2px 0 0 #fff;transform:rotate(-6deg)}
+  .logo-texto{color:#fff;line-height:1.15}
+  .logo-texto strong{display:block;font-size:1.35rem}
+  .logo-texto small{font-size:.95rem;opacity:.92}
+  .teste{background:var(--amarelo);color:#5a3d00;font-weight:800;padding:8px 14px;border-radius:999px;font-size:.9rem;white-space:nowrap}
+  main{padding:8px clamp(18px,5vw,48px) 48px}
+  .hero{background:var(--branco);border-radius:28px;padding:clamp(26px,6vw,56px);text-align:center;border:5px solid var(--laranja)}
+  .hero h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;color:var(--verde-escuro);margin-bottom:16px}
+  .hero h1 .opa{color:var(--laranja)}
+  .hero p{font-size:clamp(1.05rem,2.6vw,1.3rem);color:var(--cinza);max-width:680px;margin:0 auto 28px}
+  .botoes{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  .botao{display:inline-block;text-decoration:none;font-weight:900;font-size:1.08rem;padding:16px 28px;border-radius:999px}
+  .botao-teste{background:var(--laranja);color:#fff;box-shadow:0 6px 0 var(--laranja-escuro)}
+  .botao-whats{background:var(--verde);color:#fff;box-shadow:0 6px 0 var(--verde-escuro)}
+  .aviso{margin-top:20px;font-size:.98rem;color:var(--cinza)}
+  .grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:26px}
+  .cartao{background:var(--branco);border-radius:24px;padding:28px;border-top:10px solid var(--laranja)}
+  .cartao h2{color:var(--verde-escuro);font-size:1.45rem;margin-bottom:12px}
+  .cartao p{color:var(--cinza);margin-bottom:12px}
+  .cartao ul{list-style:none}
+  .cartao li{padding:7px 0 7px 30px;position:relative}
+  .cartao li::before{content:"✓";position:absolute;left:0;top:6px;width:21px;height:21px;border-radius:50%;background:var(--verde-claro);color:var(--verde);font-weight:900;font-size:.82rem;display:grid;place-items:center}
+  .preco{font-size:1.15rem}.preco strong{color:var(--laranja-escuro);font-size:1.5rem}
+  .destaque{margin-top:26px;background:var(--amarelo);border-radius:24px;padding:28px;text-align:center;color:#4d3400}
+  .destaque h2{font-size:clamp(1.4rem,4vw,2rem);margin-bottom:10px}
+  .destaque p{max-width:720px;margin:0 auto 22px;font-size:1.05rem}
+  footer{color:#fff;text-align:center;padding:0 20px 34px;font-size:.98rem}
+  footer a{color:#fff;font-weight:800}
+  @media (max-width:560px){header{align-items:flex-start}.selo{width:76px;height:76px}.selo span{font-size:1.3rem}.teste{font-size:.8rem;padding:7px 10px}.botao{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<div class="moldura">
+  <header>
+    <a class="logo" href="#" aria-label="OPA! Ofertas Perto">
+      <span class="selo" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><polygon fill="#ffd23f" stroke="#ff7a00" stroke-width="3" stroke-linejoin="round" points="50,2 58,18 74,8 76,26 94,22 88,39 100,50 88,61 94,78 76,74 74,92 58,82 50,98 42,82 26,92 24,74 6,78 12,61 0,50 12,39 6,22 24,26 26,8 42,18"/><circle cx="50" cy="50" r="31" fill="#0a7a3d"/></svg>
+        <span>OPA!</span>
+      </span>
+      <span class="logo-texto"><strong>OPA! Ofertas Perto</strong><small>ofertas das lojas perto de você</small></span>
+    </a>
+    <span class="teste">Fase de teste</span>
+  </header>
+  <main>
+    <section class="hero">
+      <h1><span class="opa">OPA!</span> Tem oferta boa<br>perto de você.</h1>
+      <p>Veja descontos, cupons e ofertas das lojas da sua região e volte a comprar na loja física, perto da sua casa.</p>
+      <div class="botoes">
+        <a class="botao botao-teste" href="https://muse.ai/s/opa-x0k7csxox0xhnlh/aOVmB3E_PAS7MXOTCuUcDvE5pOaW3V_NL6S_Sh1lURw">Entrar no teste</a>
+        <a class="botao botao-whats" href="https://wa.me/5531997975556?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20OPA!%20Ofertas%20Perto." target="_blank" rel="noopener">WhatsApp (31) 99797-5556</a>
+      </div>
+      <p class="aviso">Estamos em fase de teste. Em breve, também na Play Store.</p>
+    </section>
+    <section class="grade" aria-label="Para consumidor e para lojista">
+      <article class="cartao">
+        <h2>Para você, consumidor</h2>
+        <p><strong>Grátis, sempre.</strong> Você só vê as ofertas e aproveita.</p>
+        <ul>
+          <li>Ofertas e cupons das lojas perto de você</li>
+          <li>Aviso quando uma loja perto posta promoção</li>
+          <li>Cupom grátis para mostrar na loja</li>
+          <li>Sem gastar nada com o aplicativo</li>
+        </ul>
+      </article>
+      <article class="cartao">
+        <h2>Para você, lojista</h2>
+        <p>Traga de volta para a sua loja o cliente que hoje só compra pela internet.</p>
+        <ul>
+          <li>Poste ofertas, cupom do dia, foto e vídeo</li>
+          <li>Quem está perto recebe o aviso e vem à loja</li>
+          <li>Nós fazemos o marketing para o consumidor baixar e usar</li>
+          <li><strong>100 primeiros lojistas: 3 meses grátis</strong></li>
+        </ul>
+      </article>
+    </section>
+    <section class="grade" aria-label="Planos do lojista">
+      <article class="cartao"><h2>Essencial</h2><p class="preco"><strong>R$ 30</strong>/mês</p><p>Para começar a postar suas ofertas e ser lembrado por quem está perto.</p></article>
+      <article class="cartao"><h2>Crescimento</h2><p class="preco"><strong>R$ 60</strong>/mês</p><p>Mais postagens, vídeo e destaque na sua categoria.</p></article>
+      <article class="cartao"><h2>Destaque</h2><p class="preco"><strong>R$ 100</strong>/mês</p><p>Mais alcance, vídeo nas ofertas e sua loja no topo para quem está perto.</p></article>
+    </section>
+    <section class="destaque">
+      <h2>Quer entrar no teste?</h2>
+      <p>Consumidor entra grátis. Lojista: garanta sua vaga entre os 100 primeiros com 3 meses grátis. Depois, planos de R$ 30, R$ 60 ou R$ 100 por mês.</p>
+      <div class="botoes">
+        <a class="botao botao-teste" href="https://muse.ai/s/opa-x0k7csxox0xhnlh/aOVmB3E_PAS7MXOTCuUcDvE5pOaW3V_NL6S_Sh1lURw">Entrar no teste</a>
+        <a class="botao botao-whats" href="https://wa.me/5531997975556?text=Ol%C3%A1!%20Quero%20entrar%20no%20teste%20do%20OPA!%20Ofertas%20Perto." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p><strong>OPA! Ofertas Perto</strong> · appopa.com.br</p>
+    <p>Dúvidas? <a href="https://wa.me/5531997975556" target="_blank" rel="noopener">WhatsApp (31) 99797-5556</a></p>
+  </footer>
+</div>
+</body>
+</html>
